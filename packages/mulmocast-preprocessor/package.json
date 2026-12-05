@@ -42,7 +42,7 @@
     "@graphai/vanilla": "^2.0.12",
     "@mulmocast/extended-types": "^0.3.0",
     "@mulmocast/script-utils": "^0.1.0",
-    "@mulmocast/types": "^2.21.0",
+    "@mulmocast/types": "^2.25.0",
     "dotenv": "^18.0.10",
     "graphai": "^2.0.18",
     "yargs": "^18.2.0",

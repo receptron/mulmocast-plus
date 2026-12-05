@@ -32,7 +32,7 @@
   },
   "homepage": "https://github.com/receptron/mulmocast-plus#readme",
   "dependencies": {
-    "@mulmocast/types": "^2.21.0",
+    "@mulmocast/types": "^2.25.0",
     "zod": "^4.6.7"
   }
 }
