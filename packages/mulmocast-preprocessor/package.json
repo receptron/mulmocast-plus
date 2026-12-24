@@ -35,17 +35,17 @@
   },
   "homepage": "https://github.com/receptron/mulmocast-plus#readme",
   "dependencies": {
-    "@graphai/anthropic_agent": "^2.1.0",
+    "@graphai/anthropic_agent": "^2.1.2",
     "@graphai/gemini_agent": "^2.1.0",
     "@graphai/groq_agent": "^2.1.0",
     "@graphai/openai_agent": "^2.1.0",
     "@graphai/vanilla": "^2.0.12",
-    "@mulmocast/extended-types": "^0.3.0",
-    "@mulmocast/script-utils": "^0.1.0",
+    "@mulmocast/extended-types": "^0.3.2",
+    "@mulmocast/script-utils": "^0.1.1",
     "@mulmocast/types": "^2.25.0",
     "dotenv": "^18.0.10",
     "graphai": "^2.0.18",
-    "yargs": "^18.2.0",
+    "yargs": "^18.2.1",
     "zod": "^4.6.7"
   },
   "devDependencies": {
