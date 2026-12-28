@@ -37,6 +37,7 @@
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.3",
     "dotenv": "^18.0.10",
+    "graphai": "^2.0.18",
     "mulmocast": "^2.25.0",
     "zod": "^4.6.7"
   },
