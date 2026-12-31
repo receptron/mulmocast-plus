@@ -37,6 +37,6 @@
     "node": ">=22.0.0"
   },
   "dependencies": {
-    "minimatch": "^11.0.22"
+    "minimatch": "^11.0.25"
   }
 }
